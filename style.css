@@ -1,0 +1,15 @@
+.menu{
+    list-style: none;
+}
+.menu_opcion{
+    display: inline-block;
+    margin: 50px;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+label{
+    display: block;
+}
